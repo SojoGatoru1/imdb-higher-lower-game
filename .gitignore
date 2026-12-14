@@ -1,0 +1,11 @@
+build/
+*.exe
+*.o
+*.obj
+# runtime files created by the game
+saves/*
+!saves/.gitkeep
+admin/
+.vscode/
+.idea/
+.DS_Store
